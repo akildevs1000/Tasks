@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/qrcodeevent", {data:[{}],fetch:{},mutations:[]});

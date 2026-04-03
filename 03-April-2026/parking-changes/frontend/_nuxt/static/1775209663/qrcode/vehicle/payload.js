@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/qrcode/vehicle", {data:[{}],fetch:{},mutations:[]});
